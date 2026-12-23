@@ -10,7 +10,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Projekti reeglid
 
-- Kõik andmebaasipäringud käivad läbi `asUser()` (`lib/db.ts`), et RLS kehtiks. Otse `sql` ainult demosisselogimise kasutajaloendis.
+- Kõik andmebaasipäringud käivad läbi `asUser()` (`lib/db.ts`), et RLS kehtiks. Otse `sql` ainult demosisselogimise kasutajaloendis ja äratuse `select 1` (`app/api/arata`).
 - Staatust ei salvestata — see arvutatakse `lib/status.ts` reeglitest. Muudatused seal vajavad testi `lib/status.test.ts`.
 - Server Actionid kasutavad `mutate()` + `parseForm()` (`lib/action-utils.ts`); veateated on eesti keeles.
 - Vormid kasutavad `ActionForm` komponenti (ei tühjenda vormi vea korral).

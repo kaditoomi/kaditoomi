@@ -69,6 +69,8 @@ Sisselogimislehel vali demokasutaja: koolijuht, ükskõik milline kolmest suuna 
    - `NEXT_PUBLIC_SUPABASE_URL`;
    - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (avalik võti, mitte *secret / service_role*).
 
+   - `CRON_SECRET` (*Sensitive*): pikk juhuslik saladus (nt 40 tähte ja numbrit). Sellega kaitstud `/api/arata` teeb kord päevas (kell 04:17 UTC, `vercel.json`) andmebaasile `select 1`, et Supabase'i tasuta projekt vaikuse tõttu ei peatuks.
+
    `DEV_LOGIN` ja `ARUANDE_KUUPAEV` jäta seadistamata. Supabase'is lülita sisse ka Database → Settings → SSL Configuration → *Enforce SSL on incoming connections*.
 9. **Koolijuht logib sisse** ja lisab **Seadetes** arengusuunad, vastutajad, andmeallikad ja reeglid. Uued kasutajad kutsutakse Supabase'is (*Invite user*); nad saavad rolli „vaatleja“, kuni koolijuht rolli muudab. Linnukese „Aktiivne“ eemaldamine peatab kasutaja ligipääsu kohe, kasutajat kustutamata.
 
